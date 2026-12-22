@@ -88,3 +88,13 @@ Template 150 titik independen dibuat tanpa label di `output/validasi/`. Untuk ev
 
 ## H. Lingkungan uji
 Uji lokal dijalankan pada Python dan pustaka yang tercatat di `output/tabel_laporan/Tabel_3_1_lingkungan_kerja.csv`. Presisi desimal sangat kecil, kompresi GeoTIFF dan render PNG dapat berbeda antarversi pustaka/sistem/font; yang harus cocok adalah angka pada presisi laporan, mask dan isi data.
+
+## I. Anggota Kelompok
+- Diva Rajes Tiadi - 11221015 (Bab - )
+- Fazly Pasha Pahlevi - 11241029 (Bab - )
+- Jasmine Aishwarya Wandha - 11241037 (Bab - )
+- Nur Muhammad Wahyu Ramadhan - 11241072 (Bab - )
+
+
+
+
