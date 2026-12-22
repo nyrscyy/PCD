@@ -1,0 +1,9 @@
+Tahap,Status
+Akuisisi/input 7 NPY,Selesai (hash cocok)
+"Eksplorasi, preprocessing, 2 segmentasi",Selesai
+"Fitur bentuk, intensitas, GLCM",Selesai
+"Representasi kontur, kode rantai, signature, Fourier",Selesai
+"Analisis sensitivitas, evaluasi proxy, kesepakatan",Selesai
+AOI administratif,Belum dipakai: BBox saja
+Ground truth independen,Belum tersedia; perlu label independen
+"ID produk, jam aktual, georeferensi asli",Perlu metadata asli CDSE

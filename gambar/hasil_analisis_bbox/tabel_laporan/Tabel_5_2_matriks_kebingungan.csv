@@ -1,0 +1,5 @@
+metode,prediksi,proxy_positif,proxy_negatif
+Backscatter Difference,positif,4,1
+Otsu air baru,positif,3,6
+Backscatter Difference,negatif,71,74
+Otsu air baru,negatif,72,69

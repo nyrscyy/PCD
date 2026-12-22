@@ -1,0 +1,9 @@
+unsur,nilai
+Area,Bingkai BBox (belum poligon administratif)
+BBox WGS84,"(98.762798, 3.498, 98.804083, 3.534581)"
+Ukuran grid,404 × 459
+Resolusi nominal (m),10.0
+Luas nominal (km²),18.5436
+Luas nominal (ha),1854.36
+Sistem koordinat,EPSG:4326; EPSG:32647 rekonstruksi
+Batas,study_bbox.geojson; bukan batas kecamatan terverifikasi

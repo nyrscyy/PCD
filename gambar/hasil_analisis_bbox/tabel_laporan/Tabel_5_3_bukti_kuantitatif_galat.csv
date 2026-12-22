@@ -1,0 +1,17 @@
+tahap,indikator,nilai
+Prapemrosesan,mean_raw_db,-6.789557933807373
+Prapemrosesan,mean_filtered_db,-6.776650905609131
+Prapemrosesan,std_raw_db,3.8595399856567383
+Prapemrosesan,std_filtered_db,2.48655366897583
+Prapemrosesan,std_residual_db,2.425507068634033
+Segmentasi,difference_saja,781.0
+Segmentasi,otsu_saja,7550.0
+Segmentasi,irisan_piksel,114.0
+Segmentasi,gabungan_piksel,8445.0
+Segmentasi,irisan_ha,1.14
+Segmentasi,IoU_antarmetode,0.01349911190053286
+Pembersihan,Backscatter Difference persen_dihapus,59.22551252847381
+Pembersihan,Otsu air baru persen_dihapus,50.856043603719144
+Evaluasi proxy,Backscatter Difference FN,71.0
+Evaluasi proxy,Otsu air baru FN,72.0
+Evaluasi independen,Jumlah label manual terisi,0.0

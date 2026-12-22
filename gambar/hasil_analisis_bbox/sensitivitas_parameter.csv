@@ -1,0 +1,25 @@
+scene,metode,threshold_db,min_piksel,piksel_kandidat,luas_ha,jumlah_objek,konfigurasi_utama
+banjir_20261031,Backscatter Difference,-4.0,1,597,5.97,94,False
+banjir_20261031,Backscatter Difference,-4.0,10,418,4.18,10,False
+banjir_20261031,Backscatter Difference,-4.0,20,347,3.47,5,False
+banjir_20261031,Backscatter Difference,-4.0,50,323,3.23,4,False
+banjir_20261031,Backscatter Difference,-3.0,1,2195,21.95,383,False
+banjir_20261031,Backscatter Difference,-3.0,10,1249,12.49,45,False
+banjir_20261031,Backscatter Difference,-3.0,20,895,8.95,18,True
+banjir_20261031,Backscatter Difference,-3.0,50,549,5.49,5,False
+banjir_20261031,Backscatter Difference,-2.0,1,9812,98.12,1384,False
+banjir_20261031,Backscatter Difference,-2.0,10,6337,63.37,251,False
+banjir_20261031,Backscatter Difference,-2.0,20,4344,43.44,104,False
+banjir_20261031,Backscatter Difference,-2.0,50,1819,18.19,15,False
+banjir_20261031,Otsu air baru,-7.502418518066406,1,19408,194.08,1777,False
+banjir_20261031,Otsu air baru,-7.502418518066406,10,14713,147.13,505,False
+banjir_20261031,Otsu air baru,-7.502418518066406,20,11097,110.97,257,False
+banjir_20261031,Otsu air baru,-7.502418518066406,50,5059,50.59,60,False
+banjir_20261031,Otsu air baru,-6.502418518066406,1,15595,155.95,1901,False
+banjir_20261031,Otsu air baru,-6.502418518066406,10,10631,106.31,413,False
+banjir_20261031,Otsu air baru,-6.502418518066406,20,7664,76.64,211,True
+banjir_20261031,Otsu air baru,-6.502418518066406,50,2206,22.06,30,False
+banjir_20261031,Otsu air baru,-5.502418518066406,1,9371,93.71,1617,False
+banjir_20261031,Otsu air baru,-5.502418518066406,10,4966,49.66,251,False
+banjir_20261031,Otsu air baru,-5.502418518066406,20,2758,27.58,88,False
+banjir_20261031,Otsu air baru,-5.502418518066406,50,396,3.96,6,False

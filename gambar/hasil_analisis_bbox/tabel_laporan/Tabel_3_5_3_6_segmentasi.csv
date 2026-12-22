@@ -1,0 +1,3 @@
+metode,ambang_db,aturan
+Backscatter Difference,-3.0,db_t - ref < ambang
+Otsu air baru,-6.502418518066406,db_t < ambang dan ref >= ambang

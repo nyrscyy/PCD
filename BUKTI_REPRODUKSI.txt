@@ -1,0 +1,21 @@
+BUKTI REPRODUKSI — PCD KELOMPOK 8
+Konfigurasi default laporan akhir, BBox Deli Tua, 2026.
+Pengujian dilakukan terpisah:
+1. Python main.py (data lokal dari paket VS Code).
+2. 22 sel notebook secara berurutan di IPython lokal (dataset dari ZIP Colab baru).
+Kedua proses keluar dengan kode 0.
+22 blok script sama persis dengan 22 sel notebook (normalisasi akhir baris).
+SHA-256 gabungan sumber kode: 417cb7226f0c1afc383841f55f1852d38ef30337925eff694e5a3d1e875eab2e
+7 NPY cocok byte demi byte dengan dua arsip kelompok (GitHub main dan final).
+11 berkas input (NPY, metadata, peta) lolos SHA-256.
+92/92 file keluaran antara kedua eksekusi: identik SHA-256.
+16/16 gambar hasil analisis yang digunakan di laporan: identik SHA-256 dengan sumber gambar laporan sebelum disisipkan ke Word/PDF.
+16/16 keluaran inti (CSV/NPY/NPZ) juga identik SHA-256 dengan keluaran lama dasar laporan.
+22/22 pemeriksaan integrasi + 3/3 unit test kontur + 22/22 uji kesesuaian angka laporan lulus.
+14 GeoTIFF, 888 objek, 947 loop dan 113.664 sampel signature.
+Lihat BUKTI_OUTPUT.csv, BUKTI_SUMBER_DATA.csv, dan verifikasi_kesesuaian_laporan.txt.
+Keterangan: uji dilakukan pada satu lingkungan Python lokal, bukan Windows atau cloud Colab sebenarnya.
+Antarversi pustaka render PNG dan presisi numerik sangat kecil dapat berbeda. Tabel dan mask harus sesuai.
+Peta dan label proxy bukan ground truth; ID produk, UTC asli dan georeferensi asli belum tersedia.
+Banner cover dekoratif tidak termasuk 16 gambar analisis. Diagram alur Gambar 3.1 direka ulang sebagai PNG.
+Gambar 3.5 asli dipertahankan, panel ketiga komposit kering; residu yang sesungguhnya diberikan terpisah.

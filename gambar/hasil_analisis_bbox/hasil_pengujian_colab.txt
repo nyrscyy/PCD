@@ -1,0 +1,23 @@
+LULUS | 7 dataset asli dan hash cocok
+LULUS | 14 mask dan 14 tabel ringkasan
+LULUS | kering_20260808 Backscatter Difference: label/luas/objek valid
+LULUS | kering_20260808 Otsu air baru: label/luas/objek valid
+LULUS | kering_20260820 Backscatter Difference: label/luas/objek valid
+LULUS | kering_20260820 Otsu air baru: label/luas/objek valid
+LULUS | kering_20260901 Backscatter Difference: label/luas/objek valid
+LULUS | kering_20260901 Otsu air baru: label/luas/objek valid
+LULUS | kering_20260913 Backscatter Difference: label/luas/objek valid
+LULUS | kering_20260913 Otsu air baru: label/luas/objek valid
+LULUS | sebelum_20261025 Backscatter Difference: label/luas/objek valid
+LULUS | sebelum_20261025 Otsu air baru: label/luas/objek valid
+LULUS | banjir_20261031 Backscatter Difference: label/luas/objek valid
+LULUS | banjir_20261031 Otsu air baru: label/luas/objek valid
+LULUS | surut_20261106 Backscatter Difference: label/luas/objek valid
+LULUS | surut_20261106 Otsu air baru: label/luas/objek valid
+LULUS | Kontur merepresentasikan semua objek
+LULUS | GeoTIFF lengkap
+LULUS | Label titik independen belum diisi otomatis
+LULUS | Hasil Difference 31 Okt cocok laporan akhir
+LULUS | Hasil Otsu 31 Okt cocok laporan akhir
+LULUS | 150 titik proxy
+22 pemeriksaan lulus.

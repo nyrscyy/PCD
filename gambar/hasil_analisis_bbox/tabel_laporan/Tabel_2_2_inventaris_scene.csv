@@ -1,0 +1,8 @@
+kode,scene,tanggal_nama_file,fase,produk,UTC_aktual,ID_produk,awan,kanal,format,file,sha256
+S1,kering_20260808,08/08/2026,Kering 8 Agu,Sentinel-1 GRD (menurut skrip kelompok),,,N/A SAR,VV + dataMask,NPY float32 (VV linear + dataMask),data/kering_20260808.npy,d4705083a9b79fad8ccadc885f7f4ab1fbaa5d9c146fdce331b95b4913a32276
+S2,kering_20260820,20/08/2026,Kering 20 Agu,Sentinel-1 GRD (menurut skrip kelompok),,,N/A SAR,VV + dataMask,NPY float32 (VV linear + dataMask),data/kering_20260820.npy,6b2d2c1bc17d17644c0831a80cae74017707e9d3c4208af1993701a21f9d20cb
+S3,kering_20260901,01/09/2026,Kering 1 Sep,Sentinel-1 GRD (menurut skrip kelompok),,,N/A SAR,VV + dataMask,NPY float32 (VV linear + dataMask),data/kering_20260901.npy,1fd68a89fff53833915a4eed51c7c99cc0c11ae42a30dd40383726e6ee33f83b
+S4,kering_20260913,13/09/2026,Kering 13 Sep,Sentinel-1 GRD (menurut skrip kelompok),,,N/A SAR,VV + dataMask,NPY float32 (VV linear + dataMask),data/kering_20260913.npy,fdd1800707640ab82098036d185f91f96fa8c3672c7e864054523fc7c25b2cc6
+S5,sebelum_20261025,25/10/2026,Sebelum 25 Okt,Sentinel-1 GRD (menurut skrip kelompok),,,N/A SAR,VV + dataMask,NPY float32 (VV linear + dataMask),data/sebelum_20261025.npy,5532423d98d6630afa34509039f3500ea53495380756f9cc73a38a3c383962cf
+S6,banjir_20261031,31/10/2026,Pengamatan 31 Okt,Sentinel-1 GRD (menurut skrip kelompok),,,N/A SAR,VV + dataMask,NPY float32 (VV linear + dataMask),data/banjir_20261031.npy,9924ca0867eea514e35265503fb7abe59eea16f3ef550f9f26afc7c040cc5732
+S7,surut_20261106,06/11/2026,Pasca 6 Nov,Sentinel-1 GRD (menurut skrip kelompok),,,N/A SAR,VV + dataMask,NPY float32 (VV linear + dataMask),data/surut_20261106.npy,5a1533b0affd52a2cbe1777dd730078e3add16a9eb838525bdf27d26bc0d4dcc

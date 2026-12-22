@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.log
+hasil_analisis_bbox/
+hasil_analisis_admin/
+hasil_analisis_bbox.zip
+hasil_analisis_admin.zip
+unduhan_cdse/

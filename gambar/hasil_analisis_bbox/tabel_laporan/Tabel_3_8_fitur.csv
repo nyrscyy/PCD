@@ -1,0 +1,10 @@
+fitur,sumber
+luas_ha,fitur_objek.csv
+keliling_grid_m,fitur_objek.csv
+kekompakan,fitur_objek.csv
+eksentrisitas,fitur_objek.csv
+rerata_db,fitur_objek.csv
+std_db,fitur_objek.csv
+glcm_contrast,fitur_objek.csv
+glcm_homogeneity,fitur_objek.csv
+glcm_energy,fitur_objek.csv

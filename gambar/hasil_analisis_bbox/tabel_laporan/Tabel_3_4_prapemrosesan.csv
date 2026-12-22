@@ -1,0 +1,5 @@
+langkah,parameter
+dB,"10 log10(max(VV, 1e-6))"
+median spasial,5 × 5
+komposit kering,median temporal 4 citra kering
+mask valid,185436

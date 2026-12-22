@@ -1,0 +1,25 @@
+UJI REPRODUKSI KOMPUTASI (BUKAN AKURASI BANJIR)
+Default laporan.
+LULUS | AOI nominal 404 × 459 dan 185436 piksel valid
+LULUS | Ambang Otsu laporan -6.5024 dB
+LULUS | Tabel 4.1 kering_20260808
+LULUS | Tabel 4.1 kering_20260820
+LULUS | Tabel 4.1 kering_20260901
+LULUS | Tabel 4.1 kering_20260913
+LULUS | Tabel 4.1 sebelum_20261025
+LULUS | Tabel 4.1 banjir_20261031
+LULUS | Tabel 4.1 surut_20261106
+LULUS | 888 objek, 947 loop, 113664 signature
+LULUS | Mask mentah dan bersih 31 Okt (2195→895; 15595→7664)
+LULUS | Irisan 114, gabungan 8445 dan IoU antarmetode 1.35%
+LULUS | Confusion matrix Backscatter Difference
+LULUS | Confusion matrix Otsu air baru
+LULUS | 150 titik proxy seimbang dan 150 titik independen kosong
+LULUS | Simpangan baku preprocessing 3.86 → 2.49 dB
+LULUS | Tabel 4.4 Backscatter Difference
+LULUS | Tabel 4.4 Otsu air baru
+LULUS | Sensitivitas parameter Backscatter Difference
+LULUS | Sensitivitas parameter Otsu air baru
+LULUS | Seluruh file pada indeks laporan tersedia
+LULUS | 11 berkas sumber cocok SHA-256
+22/22 pemeriksaan lulus.

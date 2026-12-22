@@ -1,0 +1,6 @@
+metrik,rumus
+IoU,TP/(TP+FP+FN)
+Presisi,TP/(TP+FP)
+Recall,TP/(TP+FN)
+Akurasi,(TP+TN)/(TP+TN+FP+FN)
+F1,2TP/(2TP+FP+FN)
