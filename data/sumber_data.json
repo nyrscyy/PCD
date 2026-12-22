@@ -1,0 +1,125 @@
+{
+  "judul": "Sumber data untuk reproduksi Laporan Akhir PCD Kelompok 8",
+  "repo_kelompok": "https://github.com/Reiyya10/PCD-Kel8",
+  "repo_awal": "https://github.com/LVLLVLV/PCD-Kel8",
+  "sumber_sar": "7 NPY asli yang diberikan kelompok; format VV linear + dataMask. Skrip akuisisi CDSE Process API ada pada tahap 1.1.",
+  "dokumentasi_produk": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/S1GRD.html",
+  "requested_parameters": {
+    "orbit": "DESCENDING",
+    "backCoeff": "SIGMA0_ELLIPSOID",
+    "orthorectify": true,
+    "dem": "COPERNICUS_30",
+    "window_utc": "23:00–23:30 pada tanggal dalam nama berkas; bukan jam akuisisi aktual terverifikasi"
+  },
+  "status_metadata": "ID produk, waktu akuisisi aktual, geotransform asli dan batas administratif terverifikasi belum terdapat pada data masukan. BBox rekonstruksi bukan poligon administratif.",
+  "natural_earth": {
+    "file": "ne_110m_admin_0_countries.geojson",
+    "scale": "1:110 juta",
+    "source": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/",
+    "geojson": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_admin_0_countries.geojson",
+    "purpose": "Peta konteks nasional pada Gambar 2.1; bukan batas administrasi kecamatan",
+    "sha256": "6866c877d39cba9c357620878839b336d569f8c662d3cfab4cb1dbe2d39c977f"
+  },
+  "bbox": {
+    "file": "study_bbox.geojson",
+    "source": "Koordinat skrip akuisisi kelompok",
+    "sha256": "e373bcf771067bccd10121875261495eecb432932932fdb76ac2f7d0139b8f30"
+  },
+  "dataset_metadata": {
+    "file": "metadata_dataset.json",
+    "sha256": "00c95b70835e7d286325ecaeb2b2a07c881eafb4094366ddcfae845d2042e56f"
+  },
+  "records": [
+    {
+      "file": "banjir_20261031.npy",
+      "date_from_filename": "20261031",
+      "shape": [
+        404,
+        459,
+        2
+      ],
+      "dtype": "float32",
+      "sha256": "9924ca0867eea514e35265503fb7abe59eea16f3ef550f9f26afc7c040cc5732",
+      "product_id": null,
+      "actual_acquisition_utc": null
+    },
+    {
+      "file": "kering_20260808.npy",
+      "date_from_filename": "20260808",
+      "shape": [
+        404,
+        459,
+        2
+      ],
+      "dtype": "float32",
+      "sha256": "d4705083a9b79fad8ccadc885f7f4ab1fbaa5d9c146fdce331b95b4913a32276",
+      "product_id": null,
+      "actual_acquisition_utc": null
+    },
+    {
+      "file": "kering_20260820.npy",
+      "date_from_filename": "20260820",
+      "shape": [
+        404,
+        459,
+        2
+      ],
+      "dtype": "float32",
+      "sha256": "6b2d2c1bc17d17644c0831a80cae74017707e9d3c4208af1993701a21f9d20cb",
+      "product_id": null,
+      "actual_acquisition_utc": null
+    },
+    {
+      "file": "kering_20260901.npy",
+      "date_from_filename": "20260901",
+      "shape": [
+        404,
+        459,
+        2
+      ],
+      "dtype": "float32",
+      "sha256": "1fd68a89fff53833915a4eed51c7c99cc0c11ae42a30dd40383726e6ee33f83b",
+      "product_id": null,
+      "actual_acquisition_utc": null
+    },
+    {
+      "file": "kering_20260913.npy",
+      "date_from_filename": "20260913",
+      "shape": [
+        404,
+        459,
+        2
+      ],
+      "dtype": "float32",
+      "sha256": "fdd1800707640ab82098036d185f91f96fa8c3672c7e864054523fc7c25b2cc6",
+      "product_id": null,
+      "actual_acquisition_utc": null
+    },
+    {
+      "file": "sebelum_20261025.npy",
+      "date_from_filename": "20261025",
+      "shape": [
+        404,
+        459,
+        2
+      ],
+      "dtype": "float32",
+      "sha256": "5532423d98d6630afa34509039f3500ea53495380756f9cc73a38a3c383962cf",
+      "product_id": null,
+      "actual_acquisition_utc": null
+    },
+    {
+      "file": "surut_20261106.npy",
+      "date_from_filename": "20261106",
+      "shape": [
+        404,
+        459,
+        2
+      ],
+      "dtype": "float32",
+      "sha256": "5a1533b0affd52a2cbe1777dd730078e3add16a9eb838525bdf27d26bc0d4dcc",
+      "product_id": null,
+      "actual_acquisition_utc": null
+    }
+  ]
+}
